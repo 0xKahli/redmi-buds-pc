@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 description = "Native Windows control panel for Redmi Buds 6 Lite earbuds (battery, ANC, EQ, find my buds)"
 license = "AGPL-3.0-or-later"
-repository = "https://github.com/0xKahli/redmibuds"
+repository = "https://github.com/0xKahli/redmi-buds-pc"
 
 [dependencies]
 eframe = { version = "0.37.0", default-features = false, features = ["default_fonts", "glow"] }
