@@ -10,6 +10,8 @@ Linux version of the [Windows app](../README.md) and shares its protocol code.
 - Tray icon with quick noise-control switching; closing the window keeps it in the tray
 - Command line and D-Bus interface, for scripts and bar widgets
 
+> **Only tested on Arch Linux** (with Hyprland). Other distros may work, but are untested.
+
 ## Install (Arch)
 
 ```sh
@@ -47,7 +49,7 @@ background service.
 
 ## Compatibility
 
-Tested with Redmi Buds 6 Lite (firmware 1.0.5.1) on Arch Linux with Hyprland.
+Tested with Redmi Buds 6 Lite (firmware 1.0.5.1) on Arch Linux with Hyprland only.
 Other Redmi Buds that use the same protocol may work, but are untested.
 
 ## Credits and license
