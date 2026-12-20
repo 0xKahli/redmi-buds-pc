@@ -12,6 +12,8 @@ A small native Windows app to control **Redmi Buds 6 Lite** earbuds from your PC
 
 It talks to the buds directly over Bluetooth (RFCOMM) using the Windows Runtime APIs, so the buds just need to be paired with Windows as normal.
 
+**On Linux?** See [linux/](linux/README.md) for the Linux version.
+
 ## Usage
 
 1. Pair the buds in **Windows Settings → Bluetooth & devices**.

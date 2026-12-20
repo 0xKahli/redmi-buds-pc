@@ -1,0 +1,18 @@
+[package]
+name = "redmibuds"
+version = "0.1.0"
+edition = "2024"
+description = "Linux control panel for Redmi Buds 6 Lite earbuds (battery, ANC, EQ, find my buds)"
+license = "AGPL-3.0-or-later"
+repository = "https://github.com/0xKahli/redmi-buds-pc"
+
+[dependencies]
+eframe = { version = "0.37.0", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+ksni = { version = "0.3", default-features = false, features = ["blocking", "async-io"] }
+libc = "0.2"
+serde_json = "1"
+zbus = "5"
+
+[profile.release]
+lto = "thin"
+strip = true

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Redmi Buds
+Comment=Battery, noise control and equalizer for Redmi Buds
+Exec=redmibuds
+Icon=redmibuds
+Categories=AudioVideo;Audio;Settings;
+Keywords=earbuds;bluetooth;anc;xiaomi;
+StartupWMClass=redmibuds
