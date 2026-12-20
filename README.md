@@ -63,7 +63,7 @@ See [linux/README.md](linux/README.md) for more.
 
 ## Compatibility
 
-Tested with Redmi Buds 6 Lite (firmware 1.0.5.1), on Windows and on Arch Linux. The Linux version is new and has only been tested on Arch: connecting, status and noise control are tested, while changing the EQ and find my buds are not yet.
+Tested with Redmi Buds 6 Lite (firmware 1.0.5.1), on Windows and on Arch Linux. All features work on both. Other Linux distros are untested.
 
 Other Redmi Buds models that use the same protocol (e.g. Buds 5 Pro, 6, 6 Pro, 6 Active) may work, since the app looks for any paired device whose name contains "Redmi Buds", but they are untested and some features may differ.
 
